@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: notification-bot
+
+  aop:
+    proxy-target-class: true
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: ${RABBIT_USER:admin}
+    password: ${RABBIT_PASSWORD:admin}
+
+telegram:
+  bot:
+    username: ${BOT_NAME}
+    token: ${TEL_TOKEN}
+
+rabbitmq:
+    queue:
+        name: ${RABBIT_QUEUE:queue}
+
+server:
+  port: 8083
